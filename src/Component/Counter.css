@@ -1,71 +1,62 @@
-/* Background center */
-body {
-  margin: 0;
-  height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  background: linear-gradient(135deg, #667eea, #764ba2, #ff758c);
-  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-}
-
-/* Main Card */
 .counterContainer {
-  background: rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(15px);
-  padding: 30px;
+  background: white;
   border-radius: 20px;
-  width: 300px;
-  text-align: center;
+  padding: 2rem;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  text-align: center;
+  width: 100%;
+  max-width: 400px;
+  transition: transform 0.3s ease;
 }
 
-/* Counter Number */
+.counterContainer:hover {
+  transform: translateY(-5px);
+}
+
 .CounterAdd {
-  font-size: 48px;
+  font-size: 4rem;
   font-weight: bold;
-  color: #fff;
-  margin-bottom: 25px;
-  letter-spacing: 2px;
+  color: #667eea;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
-/* Button container */
 .Countbtn {
   display: flex;
-  gap: 15px;
+  gap: 1rem;
+  justify-content: center;
 }
 
-/* Buttons common */
 .Countbtn button {
-  flex: 1;
-  padding: 10px;
-  border: none;
-  border-radius: 12px;
-  font-size: 16px;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
   font-weight: 600;
+  border: none;
+  border-radius: 10px;
   cursor: pointer;
   transition: all 0.3s ease;
 }
 
-/* Increase button */
 .increase {
-  background: #22c55e;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
   color: white;
 }
 
 .increase:hover {
-  background: #16a34a;
-  transform: scale(1.05);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
 }
 
-/* Decrease button */
 .decrease {
-  background: #ef4444;
-  color: white;
+  background: #f3f4f6;
+  color: #4b5563;
 }
 
 .decrease:hover {
-  background: #dc2626;
-  transform: scale(1.05);
+  background: #e5e7eb;
+  transform: translateY(-2px);
 }

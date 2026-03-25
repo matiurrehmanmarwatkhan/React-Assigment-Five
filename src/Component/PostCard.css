@@ -1,86 +1,98 @@
-/* Card */
 .postCard {
-  width: 380px;
-  background: #fff;
-  border-radius: 16px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  background: white;
+  border-radius: 20px;
   overflow: hidden;
-  transition: 0.3s;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 500px;
+  transition: transform 0.3s ease;
 }
 
 .postCard:hover {
   transform: translateY(-5px);
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
 }
 
-/* Header */
 .header {
-  padding: 15px;
-  border-bottom: 1px solid #eee;
+  padding: 1.5rem;
+  border-bottom: 1px solid #e5e7eb;
 }
 
 .header h2 {
-  margin: 0;
-  font-size: 18px;
+  margin: 0 0 0.25rem 0;
+  color: #1f2937;
+  font-size: 1.25rem;
 }
 
 .header p {
-  margin: 3px 0 0;
-  font-size: 12px;
-  color: gray;
+  margin: 0;
+  color: #9ca3af;
+  font-size: 0.875rem;
 }
 
-/* Image */
+.image {
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+}
+
 .image img {
   width: 100%;
-  height: 220px;
+  height: 100%;
   object-fit: cover;
+  transition: transform 0.3s ease;
 }
 
-/* Stats */
+.postCard:hover .image img {
+  transform: scale(1.05);
+}
+
 .postStates {
   display: flex;
-  justify-content: space-between;
-  padding: 10px 15px;
-  font-size: 14px;
-  color: #555;
-  border-bottom: 1px solid #eee;
+  justify-content: space-around;
+  padding: 1rem 1.5rem;
+  background: #f9fafb;
+  border-top: 1px solid #e5e7eb;
+  border-bottom: 1px solid #e5e7eb;
+  color: #4b5563;
+  font-size: 0.875rem;
+  font-weight: 500;
 }
 
-/* Actions */
+.postStates span {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
 .postAction {
   display: flex;
   justify-content: space-around;
-  padding: 10px;
+  padding: 1rem 1.5rem;
+  gap: 0.5rem;
 }
 
 .postAction button {
   flex: 1;
-  margin: 0 5px;
-  padding: 8px;
-  border: none;
-  border-radius: 8px;
-  background: transparent;
-  cursor: pointer;
+  padding: 0.75rem;
+  font-size: 1rem;
   font-weight: 600;
-  transition: 0.3s;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: #f3f4f6;
+  color: #4b5563;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
 }
 
-/* Hover Effects */
 .postAction button:hover {
-  background: #f0f2f5;
-  transform: scale(1.05);
+  background: #e5e7eb;
+  transform: translateY(-2px);
 }
 
-/* Individual hover colors */
-.postAction button:nth-child(1):hover {
-  color: #1877f2;
-}
-
-.postAction button:nth-child(2):hover {
-  color: #42b72a;
-}
-
-.postAction button:nth-child(3):hover {
-  color: #f02849;
+.postAction button:active {
+  transform: translateY(0);
 }
