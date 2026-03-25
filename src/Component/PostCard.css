@@ -1,0 +1,86 @@
+/* Card */
+.postCard {
+  width: 380px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.postCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Header */
+.header {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.header h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.header p {
+  margin: 3px 0 0;
+  font-size: 12px;
+  color: gray;
+}
+
+/* Image */
+.image img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Stats */
+.postStates {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 15px;
+  font-size: 14px;
+  color: #555;
+  border-bottom: 1px solid #eee;
+}
+
+/* Actions */
+.postAction {
+  display: flex;
+  justify-content: space-around;
+  padding: 10px;
+}
+
+.postAction button {
+  flex: 1;
+  margin: 0 5px;
+  padding: 8px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+/* Hover Effects */
+.postAction button:hover {
+  background: #f0f2f5;
+  transform: scale(1.05);
+}
+
+/* Individual hover colors */
+.postAction button:nth-child(1):hover {
+  color: #1877f2;
+}
+
+.postAction button:nth-child(2):hover {
+  color: #42b72a;
+}
+
+.postAction button:nth-child(3):hover {
+  color: #f02849;
+}
